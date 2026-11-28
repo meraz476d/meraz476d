@@ -4,7 +4,7 @@
 
   <!-- Motion Animated Name & Role (Typing SVG) -->
   <a href="https://mohammad-meraz.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=700&height=60&lines=Hi+there%2C+I'm+Mohammad+Meraz+%F0%9F%91%8B;Mobile+Application+Developer;UI%2FUX+Application+Designer;Exploring+Large+Language+Models+(LLMs);CS+%26+Engineering+Undergrad" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=700&height=60&lines=Hi+there%2C+I'm+Mohammad+Meraz+%F0%9F%91%8B;Mobile+Application+Developer;UI%2FUX+Application+Designer;Exploring+Large+Language+Models+(LLMs);CSE+%26+Engineering+Undergrad" alt="Typing SVG" />
   </a>
 
   <br/>
